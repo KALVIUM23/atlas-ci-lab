@@ -23,6 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-    steps:  
+    steps:
+      - name: Deploy
         env:
           APP_TOKEN: ${{ secrets.APP_TOKEN }}
